@@ -1,0 +1,42 @@
+# ─── ClawHub / OpenClaw ──────────────────────────────────────────────────────
+.clawhub/
+
+# ─── Runtime output ───────────────────────────────────────────────────────────
+workspace/archive/
+*.html
+*.pdf
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+.Python
+.venv/
+venv/
+env/
+.env
+.eggs/
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ─── IDE / OS ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Testing artifacts ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
